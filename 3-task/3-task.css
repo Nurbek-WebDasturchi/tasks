@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+nav {
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 15% 85%;
+  background: linear-gradient(
+    to bottom,
+    #000000 0%,
+    #04106f 25%,
+    #085cd3 50%,
+    #106ff4 75%,
+    #5163ec 100%
+  );
+}
+.logo {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  padding: 10px;
+}
+.nav-list {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: transparent;
+}
+form {
+  width: 70%;
+}
+.search-input {
+  width: 90%;
+  border: 2px solid #363636;
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  padding: 10px;
+}
+.search-btn {
+  background-color: rgb(233, 231, 229);
+  color: black;
+  border-radius: 0 15px 15px 0;
+  padding: 10px;
+}
+.default-btn {
+  padding: 10px;
+  background-color: #212121;
+  border: none;
+  border-radius: 15px;
+  color: #000000;
+  /* ss */
+  /* Ko'kimtir shaffof fon */
+  background: rgba(14, 2, 123, 0.18);
+
+  /* Orqa fonni blur qilish */
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+  /* Shisha chegarasi */
+  border-radius: 15px;
+
+  /* Ichki yorug'lik va soya */
+  box-shadow:
+    /* inset 0 1px 1px rgba(255, 255, 255, 0.5), */
+    inset 0 -1px 2px rgba(255, 255, 255, 0.1),
+    0 8px 25px rgba(0, 0, 0, 0.15);
+
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.default-btn:hover {
+  background-color: #212121;
+  color: white;
+}
+.filter-btn {
+  width: 100px;
+}
+.about-us {
+}
+.mode-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* main */
+.temporary {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80%;
+  padding: 10px;
+  text-align: center;
+  color: #000000;
+}

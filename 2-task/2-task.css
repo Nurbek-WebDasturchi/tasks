@@ -1,0 +1,107 @@
+body {
+  display: flex;
+  align-items: center;
+}
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.expense-card {
+  height: 80%;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  background-color: #3a3737;
+  padding: 10px;
+  border-radius: 10px;
+}
+.app-title {
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
+.description-text {
+  text-align: center;
+  color: white;
+}
+.total-balance {
+  color: white;
+  font-weight: 900;
+}
+.income {
+  color: white;
+  border: 3px solid rgb(4, 252, 66);
+  padding: 10px;
+  border-radius: 10px;
+}
+.expense {
+  color: white;
+  border: 3px solid red;
+  padding: 10px;
+  border-radius: 10px;
+}
+.total-history__card {
+  border: 3px solid rgb(5, 20, 224);
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.total-history {
+  color: white;
+}
+.title {
+  color: white;
+}
+label {
+  display: block;
+  color: white;
+}
+input {
+  width: 100%;
+  outline: none;
+  display: inline-block;
+  background-color: transparent;
+  border: 2px solid black;
+  color: white;
+  font-weight: 800;
+  border-radius: 10px;
+  padding: 10px;
+}
+input:focus {
+  border: 3px solid blue;
+}
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+.add-btn {
+  width: 100%;
+  margin-top: 10px;
+  background-color: rgb(128, 94, 251);
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+.add-btn:hover {
+  background-color: blue;
+}
+.info {
+  text-align: center;
+  padding-top: 5px;
+  color: rgb(255, 0, 0);
+}
+.delete-btn {
+  color: red;
+}
+.delete-btn:hover {
+  color: rgb(255, 52, 52);
+}
+@media only screen and (min-width: 767px) {
+  .expense-card {
+    width: 50%;
+  }
+}
+@media (width <= 767px) {
+  .expense-card {
+    width: 100%;
+  }
+}

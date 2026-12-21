@@ -1,0 +1,22 @@
+.yellow {
+  color: yellow;
+}
+.green {
+  color: rgb(5, 228, 5);
+}
+.blue {
+  color: blue;
+}
+.dark {
+  color: #212121;
+}
+.red {
+  color: rgb(240, 74, 74);
+}
+.white {
+  color: white;
+}
+/* display private properties */
+.hide {
+  display: none;
+}

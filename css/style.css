@@ -1,0 +1,34 @@
+body {
+  background-color: #212121;
+  color: aliceblue;
+  font-family: monospace;
+}
+.task-title {
+  background-color: rgb(80, 80, 96);
+  padding: 10px;
+  color: #fff9f9;
+  font-weight: 700;
+}
+.task-span {
+  color: aquamarine;
+}
+.task-image {
+  width: 500px;
+  border-radius: 10px;
+}
+.result-btn {
+  display: inline-block;
+  width: 500px;
+  text-decoration: none;
+  text-align: center;
+  background-color: rgb(128, 94, 251);
+  color: rgb(238, 233, 233);
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-family: sans-serif;
+  font-weight: bolder;
+}
+.result-btn:hover {
+  background-color: blue;
+}
