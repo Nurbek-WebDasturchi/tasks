@@ -1,100 +1,246 @@
+:root {
+  --page: #f5f6f8;
+  --surface: #fff;
+  --text: #16181d;
+  --muted: #5d6470;
+  --line: #dfe2e8;
+  --accent: #2457f5;
+}
+[data-bs-theme="dark"] {
+  --page: #111318;
+  --surface: #1a1d24;
+  --text: #eceef2;
+  --muted: #a0a7b4;
+  --line: #2c313b;
+}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-nav {
-  padding: 10px;
-  display: grid;
-  grid-template-columns: 15% 85%;
-  background: linear-gradient(
-    to bottom,
-    #000000 0%,
-    #04106f 25%,
-    #085cd3 50%,
-    #106ff4 75%,
-    #5163ec 100%
-  );
-}
-.logo {
-  font-family:
-    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
-    Arial, sans-serif;
-  padding: 10px;
-}
-.nav-list {
-  padding: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background-color: transparent;
-}
-form {
-  width: 70%;
-}
-.search-input {
-  width: 90%;
-  border: 2px solid #363636;
-  border-top-left-radius: 15px;
-  border-bottom-left-radius: 15px;
-  padding: 10px;
-}
-.search-btn {
-  background-color: rgb(233, 231, 229);
-  color: black;
-  border-radius: 0 15px 15px 0;
-  padding: 10px;
-}
-.default-btn {
-  padding: 10px;
-  background-color: #212121;
-  border: none;
-  border-radius: 15px;
-  color: #000000;
-  /* ss */
-  /* Ko'kimtir shaffof fon */
-  background: rgba(14, 2, 123, 0.18);
-
-  /* Orqa fonni blur qilish */
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-
-  /* Shisha chegarasi */
-  border-radius: 15px;
-
-  /* Ichki yorug'lik va soya */
-  box-shadow:
-    /* inset 0 1px 1px rgba(255, 255, 255, 0.5), */
-    inset 0 -1px 2px rgba(255, 255, 255, 0.1),
-    0 8px 25px rgba(0, 0, 0, 0.15);
-
-  overflow: hidden;
-  cursor: pointer;
-  transition: 0.3s;
-}
-.default-btn:hover {
-  background-color: #212121;
-  color: white;
-}
-.filter-btn {
-  width: 100px;
-}
-.about-us {
-}
-.mode-btn {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-/* main */
-.temporary {
+body {
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  background: var(--page);
+  color: var(--text);
+}
+main {
+  flex: 1;
+}
+
+.site-header {
+  padding: 12px 0;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.logo {
+  display: flex;
   align-items: center;
-  height: 80%;
-  padding: 10px;
+  gap: 10px;
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.search-form {
+  display: flex;
+  flex: 1 1 100%;
+}
+.search-input,
+.search-btn,
+.nav-btn {
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+}
+.search-input {
+  flex: 1;
+  min-width: 0;
+  border-radius: 8px 0 0 8px;
+}
+.search-btn {
+  border-color: var(--accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--accent);
+  color: #fff;
+}
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+.nav-btn:hover {
+  border-color: var(--accent);
+}
+
+.intro {
+  max-width: 60ch;
+  margin-bottom: 28px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.service {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.service.is-open {
+  z-index: 1;
+  transform: scale(1.04);
+  border-color: var(--accent);
+  box-shadow: 0 12px 28px rgb(0 0 0 / 0.16);
+}
+.service img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--line);
+}
+.service-body {
+  padding: 16px;
+}
+.service-tag {
+  margin-bottom: 4px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.service h2 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.service-text {
+  margin-bottom: 16px;
+  color: var(--muted);
+}
+
+.more-btn,
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 500;
+}
+.more-btn {
+  width: 100%;
+  background: transparent;
+  color: var(--text);
+}
+.more-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.contacts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+.contacts[hidden] {
+  display: none;
+}
+.contact {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.contact svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.telegram svg {
+  color: #229ed9;
+}
+.instagram svg {
+  color: #d6336c;
+}
+.contact:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.call {
+  grid-column: 1 / -1;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.call,
+.call:hover {
+  color: #fff;
+}
+.call:hover {
+  filter: brightness(1.1);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+footer {
+  padding: 16px;
   text-align: center;
-  color: #000000;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
+
+@media (min-width: 768px) {
+  .search-form {
+    flex: 1 1 240px;
+    max-width: 480px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service {
+    transition: none;
+  }
+}
+.price {
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+/* Kartalar bir xil balandlikda */
+.service {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.service-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.service-text {
+  flex: 1;
+}
+/* Tugmalar rasm ustida ochiladi, karta balandligi o'zgarmaydi */
+.contacts {
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 4 / 3;
+  align-content: center;
+  margin: 0;
+  padding: 16px;
+  background: var(--surface);
 }
